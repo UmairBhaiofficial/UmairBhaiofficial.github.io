@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HideIt Privacy Policy</title>
+<style>
+  :root { --ink:#1b1830; --muted:#5e5a72; --accent:#6a4bff; --bg:#f7f6fb; --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#f1effa; --muted:#b4b0cc; --bg:#0e0d16; --card:#1b1928; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:30px; margin:0 0 4px; } h2 { font-size:20px; margin:32px 0 8px; color:var(--accent); }
+  .muted { color:var(--muted); } .card { background:var(--card); border-radius:16px; padding:18px 20px; margin:16px 0; }
+  li { margin:6px 0; } a { color:var(--accent); }
+</style>
+</head>
+<body><main>
+<h1>HideIt Privacy Policy</h1>
+<p class="muted">Last updated: November 2026</p>
+
+<div class="card"><strong>In short:</strong> HideIt keeps your private things on your phone. Your photos, videos, files, notes and passwords are encrypted, your PIN is stored only as a hash, and the list of chats and apps you lock stays only on your device. We have no servers, no accounts, and we never see, collect or sell your content. The only data that leaves your phone is what Google's advertising service (AdMob) uses to show ads, and a random install ID used by Google Firebase to deliver app settings.</div>
+
+<h2>1. Who we are</h2>
+<p>HideIt ("the app", "we") is an app lock, chat lock and private vault for Android. Contact: <a href="mailto:vortexexcel@gmail.com">vortexexcel@gmail.com</a>.</p>
+
+<h2>2. What stays on your device (never sent to us)</h2>
+<ul>
+  <li><strong>Vault content</strong> – photos, videos, documents, secure notes and saved passwords you add. Encrypted with AES-256-GCM; the key is kept in the Android Keystore.</li>
+  <li><strong>Your PIN / pattern</strong> – stored only as a salted hash (PBKDF2), never in plain text.</li>
+  <li><strong>Locked apps, locked chats and locked profiles</strong> – the names you choose, stored only on this device.</li>
+  <li><strong>Intruder photos</strong> – front-camera photos taken after wrong PIN attempts on HideIt or on a locked chat (only if you allow the camera and keep the option on). Kept in HideIt’s private storage and encrypted inside the vault.</li>
+  <li><strong>Lock history</strong> – date, app and chat name of unlocks and failed attempts on locked chats. You can clear it at any time.</li>
+  <li><strong>Secret inbox (optional, off by default)</strong> – if you turn it on, the text of notifications from chats you locked is kept in HideIt’s private storage so you can read it behind your PIN. You can delete it at any time.</li>
+  <li><strong>Private Browser bookmarks</strong> – the browser keeps no history; cookies and cache are deleted when you leave it.</li>
+</ul>
+<p>Uninstalling HideIt deletes all of this permanently. We cannot recover it.</p>
+
+<h2>3. Permissions and why we need them</h2>
+<ul>
+  <li><strong>Accessibility service</strong> – to detect which app is opened (App Lock) and, for Chat Lock, to read the chat or group names shown on screen in the messaging apps you choose (chat list, open chat, call screen), so it can lock the chats you picked (and ask for the PIN before a locked chat opens), show the lock screen and block screenshots of locked chats. Names are compared only on your phone. HideIt does not store or share your messages or any other screen content, and nothing is sent off the device.</li>
+  <li><strong>Usage access</strong> – to know which app is in front, so locked apps can be protected.</li>
+  <li><strong>Display over other apps</strong> – to show the lock screen on top of a locked app.</li>
+  <li><strong>Notification access</strong> – to hide notifications from locked chats and apps and replace them with a neutral “New private message”. If you turn on the optional Secret inbox, the text of those notifications is kept only inside HideIt on your phone; otherwise it is not stored. It is never sent anywhere.</li>
+  <li><strong>Photos, videos and files</strong> – to move the items you choose into the encrypted vault and back.</li>
+  <li><strong>Camera</strong> – for intruder selfies (optional).</li>
+  <li><strong>Biometrics</strong> – to unlock with your fingerprint or face; handled by Android, HideIt never receives your biometric data.</li>
+  <li><strong>Notifications, foreground service, battery, start at boot</strong> – to keep App Lock running reliably.</li>
+  <li><strong>Internet</strong> – for ads and the Private Browser only.</li>
+</ul>
+
+<h2>4. Advertising (Google AdMob)</h2>
+<p>The free version shows ads from Google AdMob. AdMob may collect and process device identifiers (such as the advertising ID), approximate location derived from IP address, app interaction and diagnostic data to show and measure ads. This is governed by Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. You can reset or delete your advertising ID in Android Settings → Google → Ads.</p>
+
+<h2>4b. App settings (Google Firebase Remote Config)</h2>
+<p>HideIt uses Google Firebase Remote Config to receive simple app settings (for example how often an ad may appear). To do this, Firebase uses a Firebase installation ID — a random ID for this app install, not linked to you — and basic device information. No photos, files, messages, chat names, PINs or passwords are ever sent to Firebase. See <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>5. Sharing and selling</h2>
+<p>We do not sell your data and we do not share your vault content, PIN, chats or locked-app list with anyone.</p>
+
+<h2>6. Children</h2>
+<p>HideIt is not directed at children under 13 and is intended for users 18 and older.</p>
+
+<h2>7. Security</h2>
+<p>Vault data is encrypted on the device. Screenshots are blocked inside the app. No system is perfectly secure; please keep your PIN private and unhide important files before uninstalling.</p>
+
+<h2>8. Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version.</p>
+
+<h2>9. Contact</h2>
+<p>Questions or requests: <a href="mailto:vortexexcel@gmail.com">vortexexcel@gmail.com</a></p>
+<p class="muted">HideIt is an independent app, not affiliated with any messaging or social app it works with. All trademarks belong to their owners.</p>
+</main></body>
+</html>
